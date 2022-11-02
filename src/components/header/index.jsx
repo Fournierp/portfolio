@@ -2,7 +2,7 @@ import { Link } from 'gatsby';
 import get from 'lodash/get';
 import React from 'react';
 import { StaticImage } from 'gatsby-plugin-image';
-import { Mail, Linkedin, GitHub, Gitlab } from 'react-feather';
+import { Mail, Linkedin, GitHub } from 'react-feather';
 import Animation from '../animation';
 
 const classes = {
