@@ -54,7 +54,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v3
         with:
-          node-version: "16"
+          # Gatsby 5 needs Node 18 or later. 26 is the version the site is
+          # built with locally.
+          node-version: "26"
           cache: ${{ steps.detect-package-manager.outputs.manager }}
       - name: Setup Pages
         id: pages
